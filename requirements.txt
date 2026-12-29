@@ -1,0 +1,10 @@
+
+streamlit
+pymupdf
+scikit-learn
+pandas
+python-dotenv
+langchain
+langgraph
+langchain-openai
+pydantic
