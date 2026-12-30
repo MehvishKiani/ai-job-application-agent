@@ -4,22 +4,27 @@ import fitz
 
 def extract_cv_text(pdf_file):
 
-    """
-    Extract text from an uploaded PDF CV.
-    """
+    pdf_file.seek(0)
 
-    document = fitz.open(stream=pdf_file.read(), filetype="pdf")
+    document = fitz.open(
+        stream=pdf_file.read(),
+        filetype="pdf"
+    )
 
-    extracted_text = ""
+    pages = []
 
-    for page in document:
-        extracted_text += page.get_text() + "\n"
+    try:
+        for page in document:
+            pages.append(page.get_text("text"))
+    finally:
+        document.close()
 
-    document.close()
+    extracted_text = "\n".join(pages).strip()
 
-    if not extracted_text.strip():
+    if not extracted_text:
         raise ValueError(
-            "No readable text found. The PDF may be scanned."
+            "No readable text found. "
+            "Your PDF may be scanned."
         )
 
     return extracted_text

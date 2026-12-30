@@ -1,0 +1,183 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #7157E8;
+    --purple: #9876F5;
+    --navy: #191936;
+    --background: #F6F5FC;
+    --text: #272644;
+}
+
+html, body, [class*="css"] {
+    font-family: 'DM Sans', sans-serif;
+}
+
+.stApp {
+    background: var(--background);
+    color: var(--text);
+}
+
+.block-container {
+    max-width: 1280px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #191936, #29214D);
+    border-right: 1px solid #39315E;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3,
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label {
+    color: white !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p {
+    color: #C9C5E8 !important;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background: rgba(255,255,255,.055);
+    padding: 10px 12px;
+    border-radius: 10px;
+    margin-bottom: 7px;
+    transition: .2s ease;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background: rgba(152,118,245,.25);
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #272644 !important;
+    font-weight: 750 !important;
+}
+
+/* Dashboard cards */
+.action-card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #ECEAF7;
+    border-radius: 17px;
+    min-height: 155px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 18px rgba(45,39,100,.04);
+    transition: .2s ease;
+}
+
+.action-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(45,39,100,.09);
+}
+
+.action-card h3 {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.action-card p {
+    color: #85839F;
+    font-size: 13px;
+}
+
+/* Buttons */
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(110deg, #7157E8, #9876F5);
+    color: white !important;
+    border: none !important;
+    border-radius: 11px;
+    font-weight: 700;
+    min-height: 43px;
+    transition: .2s ease;
+    box-shadow: 0 5px 14px rgba(113,87,232,.16);
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: linear-gradient(110deg, #5941D0, #805DE5);
+    transform: translateY(-2px);
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid #ECEAF7;
+    box-shadow: 0 5px 18px rgba(45,39,100,.045);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #85839F;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #7157E8;
+    font-weight: 800;
+}
+
+/* Input fields */
+.stTextInput input,
+.stTextArea textarea {
+    background: white;
+    color: #272644;
+    border: 1px solid #E5E1F3;
+    border-radius: 11px;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #9876F5;
+    box-shadow: 0 0 0 2px rgba(152,118,245,.12);
+}
+
+/* File uploader */
+div[data-testid="stFileUploader"] {
+    background: white;
+    border: 1.5px dashed #A99AF1;
+    padding: 16px;
+    border-radius: 15px;
+}
+
+/* Expanders */
+div[data-testid="stExpander"] {
+    background: white;
+    border: 1px solid #ECEAF7;
+    border-radius: 13px;
+}
+
+/* Alerts */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Tables */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #ECEAF7;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Progress */
+.stProgress > div > div > div > div {
+    background: linear-gradient(90deg, #7157E8, #9876F5);
+}
+
+/* Divider */
+hr {
+    border-color: #E9E6F4;
+    margin: 22px 0;
+}
+
+/* Footer */
+footer {
+    visibility: hidden;
+}
